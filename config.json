@@ -1,0 +1,27 @@
+{
+  "bot_token": "9153831819:AAGZYKylmKAMFIP3tTqxKgAeSlyB6af_jj4",
+  "bot_name": "𝐌ᴜᴢᴀᴍᴍɪʟʟ 𝐍ᴜᴍʙᴇʀ 𝐋ᴏᴏᴋᴜᴩ",
+  "powered_by": "Muzammil",
+  "owner_id": 7275943377,
+  "admin_ids": [
+    7275943377
+  ],
+  "owner_username": "@immuzammil",
+  "owner_link": "https://t.me/immuzammil",
+  "official_channel_link": "https://t.me/muzammillbhai",
+  "banner_video": "",
+  "banner_preview_url": "https://youtu.be/Mwo4TKwxRXU?si=M2extwjxWDCnRx0k",
+  "welcome_bonus_coins": 5,
+  "refer_bonus_coins": 10,
+  "lookup_cost_coins": 1,
+  "button_themes": {
+    "lookup": "success",
+    "utility": "danger",
+    "links": "primary",
+    "admin": "danger"
+  },
+  "apis": {
+    "num_lookup_api": "https://shadan-chi.vercel.app/api/index?number={number}",
+    "num_lookup_api_key": "Cybermods"
+  }
+}
